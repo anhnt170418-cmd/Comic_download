@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 350px; font-family: sans-serif; padding: 10px; }
+    h2 { font-size: 16px; margin-top: 0; text-align: center; color: #333; }
+    
+    /* Style chung cho button */
+    button { width: 100%; padding: 8px; cursor: pointer; color: white; border: none; border-radius: 4px; margin-bottom: 5px; font-weight: bold;}
+    button:disabled { background: #ccc !important; cursor: not-allowed; }
+    
+    /* Các màu nút */
+    #btn-scan { background: #6f42c1; } /* Màu tím */
+    #btn-info { background: #17a2b8; width: 48%; float: left; } /* Màu xanh ngọc */
+    #btn-download { background: #007bff; width: 48%; float: right; } /* Màu xanh dương */
+    
+    .action-row { overflow: hidden; margin-bottom: 5px; } /* Chứa 2 nút ngang nhau */
+
+    #chapter-list { width: 100%; height: 200px; border: 1px solid #ddd; margin: 10px 0; overflow-y: scroll; font-size: 12px; }
+    .status-bar { font-size: 12px; color: #666; margin-top: 5px; clear: both; }
+    .progress-container { width: 100%; background-color: #f1f1f1; height: 10px; border-radius: 5px; margin-top: 5px; display: none;}
+    .progress-bar { width: 0%; height: 100%; background-color: #28a745; border-radius: 5px; transition: width 0.3s; }
+  </style>
+</head>
+<body>
+  <h2>Damconuong Downloader</h2>
+  <div id="manga-title" style="font-weight: bold; font-size: 13px; margin-bottom: 5px;">Chưa quét truyện</div>
+
+  <button id="btn-scan">🔍 1. Quét Chapter</button>
+  
+  <select id="chapter-list" multiple></select>
+  
+  <div class="action-row">
+    <button id="btn-info" disabled>⬇️ Tải Info</button>
+    <button id="btn-download" disabled>⬇️ Tải Chap</button>
+  </div>
+  
+  <div class="progress-container" id="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+  <div class="status-bar" id="status-log">Sẵn sàng.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Damconuong Comic Downloader",
+  "version": "1.0",
+  "description": "Tool tải truyện tranh hỗ trợ chọn chapter và lưu thư mục.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
